@@ -1,0 +1,34 @@
+*{ 
+    margin : 0;
+    padding : 0;
+}
+body{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.calculator{
+    background-color:brown;
+    margin-top: 10%;
+}
+.buttons-grid{
+    display : grid;
+    grid-template-columns: 33% 33% 33%;
+    grid-column: auto;
+    gap:3px;
+    padding-left:3px;
+    padding-right:3px;
+}
+.button{
+    background-color:cornsilk;
+    border-radius: 3px;
+    padding:3px;
+    border-color:black;
+}
+.inp{
+    background-color: coral;
+    padding : 3px;
+}
+.btn{
+    background-color: darkmagenta;
+}
